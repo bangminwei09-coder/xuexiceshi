@@ -1,0 +1,19 @@
+- generic [ref=e4]:
+  - generic [ref=e5]: 可上线版本
+  - heading "精灵英语正式系统" [level=1] [ref=e6]
+  - paragraph [ref=e7]: 现在这版已经接上登录、SQLite 数据库、服务端判题与后台接口。
+  - generic [ref=e8]:
+    - button "登录" [ref=e9] [cursor=pointer]
+    - button "注册" [ref=e10] [cursor=pointer]
+  - generic [ref=e11]:
+    - generic [ref=e12]:
+      - text: 邮箱
+      - textbox "邮箱" [ref=e13]: demo@petenglish.local
+    - generic [ref=e14]:
+      - text: 密码
+      - textbox "密码" [ref=e15]: Demo123!
+    - button "登录系统" [ref=e16] [cursor=pointer]
+  - generic [ref=e17]:
+    - strong [ref=e18]: 内置演示账号
+    - paragraph [ref=e19]: "家长：`demo@petenglish.local` / `Demo123!`"
+    - paragraph [ref=e20]: "管理员：`admin@petenglish.local` / `Admin123!`"

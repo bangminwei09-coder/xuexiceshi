@@ -1,0 +1,77 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link "回到首页" [ref=e4] [cursor=pointer]:
+      - /url: "#home"
+      - text: 作品集
+    - navigation "主导航" [ref=e5]:
+      - link "首页" [ref=e6] [cursor=pointer]:
+        - /url: "#home"
+      - link "关于我" [ref=e7] [cursor=pointer]:
+        - /url: "#about"
+      - link "项目" [ref=e8] [cursor=pointer]:
+        - /url: "#projects"
+      - link "联系" [ref=e9] [cursor=pointer]:
+        - /url: "#contact"
+  - main [ref=e10]:
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - heading "你好，我是 Alex，一名前端开发者。" [level=1] [ref=e13]
+        - paragraph [ref=e14]: 我喜欢把想法做成清晰、好用、响应式的网站，也正在持续学习 React、组件化开发和用户体验设计。
+        - generic "主要操作" [ref=e15]:
+          - link "查看项目" [ref=e16] [cursor=pointer]:
+            - /url: "#projects"
+          - link "联系我" [ref=e17] [cursor=pointer]:
+            - /url: "#contact"
+      - img "开发者工作台插画" [ref=e19]
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - text: About
+        - heading "关于我" [level=2] [ref=e22]
+      - generic [ref=e23]:
+        - paragraph [ref=e24]: 我是一名正在成长中的前端开发者，熟悉 HTML、CSS、JavaScript 和 React。写代码时，我会优先考虑页面结构是否清楚、样式是否易维护、 用户在手机和电脑上是否都能舒服地浏览。
+        - list "技能列表" [ref=e25]:
+          - listitem [ref=e26]: React 组件开发
+          - listitem [ref=e27]: 响应式页面布局
+          - listitem [ref=e28]: HTML / CSS / JavaScript
+          - listitem [ref=e29]: 基础 UI 设计与交互
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - text: Projects
+        - heading "项目展示" [level=2] [ref=e32]
+      - generic [ref=e33]:
+        - article [ref=e34]:
+          - heading "个人博客页面" [level=3] [ref=e35]
+          - paragraph [ref=e36]: 使用 React 组件拆分文章列表、标签筛选和详情预览。
+          - generic "个人博客页面 使用的技术" [ref=e37]:
+            - generic [ref=e38]: React
+            - generic [ref=e39]: CSS
+            - generic [ref=e40]: 响应式
+        - article [ref=e41]:
+          - heading "待办事项应用" [level=3] [ref=e42]
+          - paragraph [ref=e43]: 支持新增、完成、删除任务，用状态管理练习交互逻辑。
+          - generic "待办事项应用 使用的技术" [ref=e44]:
+            - generic [ref=e45]: JavaScript
+            - generic [ref=e46]: State
+            - generic [ref=e47]: UI
+        - article [ref=e48]:
+          - heading "天气查询卡片" [level=3] [ref=e49]
+          - paragraph [ref=e50]: 练习接口数据展示、加载状态和移动端卡片布局。
+          - generic "天气查询卡片 使用的技术" [ref=e51]:
+            - generic [ref=e52]: API
+            - generic [ref=e53]: Fetch
+            - generic [ref=e54]: Card
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - text: Contact
+        - heading "联系方式" [level=2] [ref=e57]
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - heading "一起聊聊你的想法" [level=3] [ref=e60]
+          - paragraph [ref=e61]: 如果你想交流前端学习、项目合作，或者只是想看看我的更多作品， 欢迎通过下面的方式联系我。
+        - generic [ref=e62]:
+          - link "hello@example.com" [ref=e63] [cursor=pointer]:
+            - /url: mailto:hello@example.com
+          - link "GitHub" [ref=e64] [cursor=pointer]:
+            - /url: https://github.com/
+  - contentinfo [ref=e65]:
+    - paragraph [ref=e66]: © 2026 Alex Portfolio. Built with React.
